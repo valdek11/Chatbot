@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chuma Ai</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="logo">CA</div>
+      <div class="brand">
+        <h1>Chuma Ai</h1>
+        <p>Assistente pessoal do Valdeque</p>
+      </div>
+      <button type="button" class="btn-menu" id="btn-menu" aria-label="Abrir perguntas" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <nav class="menu" id="menu" hidden>
+      <p class="menu-label">Perguntas rápidas</p>
+      <div class="menu-grid" id="menu-grid"></div>
+    </nav>
+
+    <main class="chat" id="chat"></main>
+
+    <footer class="footer">
+      <form class="form" id="form">
+        <input type="text" id="input" placeholder="Escreve a tua pergunta..." autocomplete="off" maxlength="500">
+        <button type="submit" class="btn-send" aria-label="Enviar">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+          </svg>
+        </button>
+      </form>
+      <div class="quick" id="quick"></div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
